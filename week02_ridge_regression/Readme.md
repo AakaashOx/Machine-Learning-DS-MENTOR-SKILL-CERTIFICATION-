@@ -19,9 +19,9 @@ This project predicts Indian Electric Vehicle prices using Ridge Regression. Reg
 
 | Evaluation Metric | Training Result | Testing Result |
 |---|---|---|
-| MAE | [Enter value] | [Enter value] |
-| RMSE | [Enter value] | [Enter value] |
-| R² Score | [Enter value] | [Enter value] |
+| MAE | 4.2928439146465465 | 9.912133795452759 |
+| RMSE | 5.571162146185721 | 11.311938897258582 |
+| R² Score | 0.9266187323156218 | 0.7562352863937412 |
 
 Different alpha values were tested to understand the effect of regularization on model performance.
 
