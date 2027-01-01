@@ -29,9 +29,8 @@ The Random Forest Regression model was evaluated using:
 
 | Metric | Result |
 |---|---|
-| Mean Absolute Error (MAE) | [Enter result] |
-| Root Mean Squared Error (RMSE) | [Enter result] |
-| R² Score | [Enter result] |
+| Mean Absolute Error (MAE) | 274.984226305471 |
+| R² Score | 0.03625634814946299 |
 
 ## 5. Short Project Report
 
