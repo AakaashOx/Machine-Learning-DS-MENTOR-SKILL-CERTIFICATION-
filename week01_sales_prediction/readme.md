@@ -22,8 +22,6 @@ This project predicts house prices using the California Housing dataset and a Ra
 ### Actual vs Predicted House Prices
 ![Actual vs Predicted](actual_vs_predicted.png)
 
-### Feature Importance
-![Feature Importance](feature_importance.png)
 
 ## 4. Results and Evaluation
 
